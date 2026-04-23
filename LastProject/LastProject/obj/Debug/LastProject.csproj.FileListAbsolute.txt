@@ -1,0 +1,12 @@
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\bin\Debug\Database1.mdf
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\bin\Debug\Database1_log.ldf
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\bin\Debug\LastProject.exe.config
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\bin\Debug\LastProject.exe
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\bin\Debug\LastProject.pdb
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\obj\Debug\LastProject.csproj.AssemblyReference.cache
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\obj\Debug\LastProject.Form1.resources
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\obj\Debug\LastProject.Properties.Resources.resources
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\obj\Debug\LastProject.csproj.GenerateResource.cache
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\obj\Debug\LastProject.csproj.CoreCompileInputs.cache
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\obj\Debug\LastProject.exe
+C:\Users\omarb\OneDrive\سطح المكتب\تطبيقات VS\LastProject\LastProject\obj\Debug\LastProject.pdb
